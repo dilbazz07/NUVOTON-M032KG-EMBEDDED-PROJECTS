@@ -1,0 +1,12 @@
+--cpu Cortex-M0
+".\objects\main.o"
+".\objects\gpio.o"
+".\objects\uart.o"
+".\objects\clk.o"
+".\objects\retarget.o"
+".\objects\startup_m031series.o"
+".\objects\system_m031series.o"
+--strict --scatter ".\Objects\M032GK_UART_LED_CONTROL.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\M032GK_UART_LED_CONTROL.map" -o .\Objects\M032GK_UART_LED_CONTROL.axf
