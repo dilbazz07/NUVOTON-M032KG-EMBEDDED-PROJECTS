@@ -1,0 +1,431 @@
+Dependencies for Project 'M032KG_ADC_LDR_CONTROL', Target 'Target_1': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (.\main.c)(0x6B15B58A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O1 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../NUVOTON-M032KG-main/M031BSP/Library/Device/Nuvoton/M031/Include -I ../NUVOTON-M032KG-main/M031BSP/Library/StdDriver/inc-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-D__UVISION_VERSION="543" -D_RTE_-o ./objects/main.o -MMD)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\NuMicro.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\irqn.h)(0x6B0C1A34)
+I (C:\Users\Asus\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0.h)(0x6AF9E7CA)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\system_M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\acmp_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\adc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\clk_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\crc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ebi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\fmc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\gpio_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\hdiv_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\i2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pdma_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\bpwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\qspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\spi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\sys_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\rtc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\timer_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ui2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\usbd_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uuart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wwdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\sys.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\clk.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\acmp.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\adc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\crc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\ebi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\fmc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\gpio.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pdma.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\bpwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\qspi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\rtc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\hdiv.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\timer.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usbd.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wdt.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wwdt.h)(0x6B0C1A35)
+F (..\M031BSP\Library\StdDriver\src\clk.c)(0x6B0C1A35)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O1 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../NUVOTON-M032KG-main/M031BSP/Library/Device/Nuvoton/M031/Include -I ../NUVOTON-M032KG-main/M031BSP/Library/StdDriver/inc-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-D__UVISION_VERSION="543" -D_RTE_-o ./objects/clk.o -MMD)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\irqn.h)(0x6B0C1A34)
+I (C:\Users\Asus\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0.h)(0x6AF9E7CA)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\system_M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\acmp_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\adc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\clk_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\crc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ebi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\fmc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\gpio_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\hdiv_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\i2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pdma_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\bpwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\qspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\spi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\sys_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\rtc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\timer_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ui2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\usbd_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uuart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wwdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\sys.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\clk.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\acmp.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\adc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\crc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\ebi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\fmc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\gpio.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pdma.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\bpwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\qspi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\rtc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\hdiv.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\timer.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usbd.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wdt.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wwdt.h)(0x6B0C1A35)
+F (..\M031BSP\Library\StdDriver\src\adc.c)(0x6B0C1A35)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O1 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../NUVOTON-M032KG-main/M031BSP/Library/Device/Nuvoton/M031/Include -I ../NUVOTON-M032KG-main/M031BSP/Library/StdDriver/inc-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-D__UVISION_VERSION="543" -D_RTE_-o ./objects/adc.o -MMD)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\irqn.h)(0x6B0C1A34)
+I (C:\Users\Asus\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0.h)(0x6AF9E7CA)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\system_M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\acmp_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\adc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\clk_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\crc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ebi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\fmc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\gpio_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\hdiv_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\i2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pdma_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\bpwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\qspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\spi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\sys_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\rtc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\timer_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ui2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\usbd_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uuart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wwdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\sys.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\clk.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\acmp.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\adc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\crc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\ebi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\fmc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\gpio.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pdma.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\bpwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\qspi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\rtc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\hdiv.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\timer.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usbd.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wdt.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wwdt.h)(0x6B0C1A35)
+F (..\M031BSP\Library\StdDriver\src\gpio.c)(0x6B0C1A35)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O1 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../NUVOTON-M032KG-main/M031BSP/Library/Device/Nuvoton/M031/Include -I ../NUVOTON-M032KG-main/M031BSP/Library/StdDriver/inc-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-D__UVISION_VERSION="543" -D_RTE_-o ./objects/gpio.o -MMD)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\irqn.h)(0x6B0C1A34)
+I (C:\Users\Asus\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0.h)(0x6AF9E7CA)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\system_M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\acmp_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\adc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\clk_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\crc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ebi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\fmc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\gpio_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\hdiv_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\i2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pdma_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\bpwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\qspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\spi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\sys_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\rtc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\timer_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ui2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\usbd_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uuart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wwdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\sys.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\clk.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\acmp.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\adc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\crc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\ebi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\fmc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\gpio.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pdma.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\bpwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\qspi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\rtc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\hdiv.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\timer.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usbd.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wdt.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wwdt.h)(0x6B0C1A35)
+F (..\M031BSP\Library\StdDriver\src\uart.c)(0x6B15AC18)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O1 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../NUVOTON-M032KG-main/M031BSP/Library/Device/Nuvoton/M031/Include -I ../NUVOTON-M032KG-main/M031BSP/Library/StdDriver/inc-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-D__UVISION_VERSION="543" -D_RTE_-o ./objects/uart.o -MMD)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\NuMicro.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\irqn.h)(0x6B0C1A34)
+I (C:\Users\Asus\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0.h)(0x6AF9E7CA)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\system_M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\acmp_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\adc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\clk_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\crc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ebi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\fmc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\gpio_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\hdiv_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\i2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pdma_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\bpwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\qspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\spi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\sys_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\rtc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\timer_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ui2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\usbd_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uuart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wwdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\sys.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\clk.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\acmp.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\adc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\crc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\ebi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\fmc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\gpio.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pdma.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\bpwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\qspi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\rtc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\hdiv.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\timer.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usbd.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wdt.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wwdt.h)(0x6B0C1A35)
+F (..\M031BSP\Library\StdDriver\src\sys.c)(0x6B0C1A35)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O1 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../NUVOTON-M032KG-main/M031BSP/Library/Device/Nuvoton/M031/Include -I ../NUVOTON-M032KG-main/M031BSP/Library/StdDriver/inc-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-D__UVISION_VERSION="543" -D_RTE_-o ./objects/sys.o -MMD)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\irqn.h)(0x6B0C1A34)
+I (C:\Users\Asus\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0.h)(0x6AF9E7CA)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\system_M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\acmp_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\adc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\clk_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\crc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ebi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\fmc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\gpio_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\hdiv_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\i2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pdma_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\bpwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\qspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\spi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\sys_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\rtc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\timer_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ui2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\usbd_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uuart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wwdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\sys.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\clk.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\acmp.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\adc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\crc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\ebi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\fmc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\gpio.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pdma.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\bpwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\qspi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\rtc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\hdiv.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\timer.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usbd.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wdt.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wwdt.h)(0x6B0C1A35)
+F (RTE/Device/M032KG8AE/retarget.c)(0x6AC8DA14)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O1 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../NUVOTON-M032KG-main/M031BSP/Library/Device/Nuvoton/M031/Include -I ../NUVOTON-M032KG-main/M031BSP/Library/StdDriver/inc-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-D__UVISION_VERSION="543" -D_RTE_-o ./objects/retarget.o -MMD)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\NuMicro.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\irqn.h)(0x6B0C1A34)
+I (C:\Users\Asus\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0.h)(0x6AF9E7CA)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\system_M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\acmp_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\adc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\clk_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\crc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ebi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\fmc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\gpio_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\hdiv_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\i2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pdma_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\bpwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\qspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\spi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\sys_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\rtc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\timer_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ui2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\usbd_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uuart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wwdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\sys.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\clk.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\acmp.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\adc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\crc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\ebi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\fmc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\gpio.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pdma.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\bpwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\qspi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\rtc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\hdiv.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\timer.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usbd.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wdt.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wwdt.h)(0x6B0C1A35)
+F (RTE/Device/M032KG8AE/startup_M031Series.s)(0x6AC8DA13)(--target=arm-arm-none-eabi -mcpu=cortex-m0 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_m031series.o)
+F (RTE/Device/M032KG8AE/system_M031Series.c)(0x6AC8DA13)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O1 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../NUVOTON-M032KG-main/M031BSP/Library/Device/Nuvoton/M031/Include -I ../NUVOTON-M032KG-main/M031BSP/Library/StdDriver/inc-I./RTE/_Target_1-IC:/Users/Asus/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/Include-IC:/Users/Asus/AppData/Local/Arm/Packs/Nuvoton/NuMicroM0_DFP/1.0.3/Device/M031/StdDriver/inc-D__UVISION_VERSION="543" -D_RTE_-o ./objects/system_m031series.o -MMD)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\NuMicro.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\irqn.h)(0x6B0C1A34)
+I (C:\Users\Asus\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0.h)(0x6AF9E7CA)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\system_M031Series.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\acmp_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\adc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\clk_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\crc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ebi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\fmc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\gpio_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\hdiv_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\i2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pdma_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\pwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\bpwm_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\qspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\spi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\sys_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\rtc_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\timer_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\ui2c_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\usbd_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uspi_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\uuart_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\Device\Nuvoton\M031\Include\wwdt_reg.h)(0x6B0C1A34)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\sys.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\clk.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\acmp.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\adc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\crc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\ebi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\fmc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\gpio.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pdma.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\pwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\bpwm.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\qspi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\rtc.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\hdiv.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\timer.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usbd.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_i2c.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_spi.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\usci_uart.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wdt.h)(0x6B0C1A35)
+I (..\NUVOTON-M032KG-main\M031BSP\Library\StdDriver\inc\wwdt.h)(0x6B0C1A35)
